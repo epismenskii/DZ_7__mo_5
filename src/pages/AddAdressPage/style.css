@@ -1,0 +1,44 @@
+.container {
+  min-height: 100%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+
+}
+
+h2 {
+    margin-top: 100px;
+    font-size: 32px;
+}
+
+.input_area {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 600px;
+  margin: 20px auto;
+}
+
+input {
+  height: 35px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  padding: 5px;
+}
+
+.btns {
+  display: flex;
+  gap: 10px
+}
+
+button {
+  padding: 15px 25px;
+  border: none;
+  border-radius: 20px;
+  background: rgb(31, 119, 146);
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  width: stretch;
+}
